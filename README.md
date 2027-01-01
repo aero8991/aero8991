@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Aero
 
-<!--
-**aero8991/aero8991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data and AI engineer focused on Python, SQL, and AWS event-driven systems. I build reliable data pipelines and practical internal tools.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data quality, entity resolution, and dependable ETL/ELT
+- LLM and agent workflows for operational support
+- Small, focused open-source fixes and documentation
+
+## Technologies
+
+Python · SQL · AWS Lambda · SQS · EventBridge · AWS CDK
