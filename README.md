@@ -1,4 +1,4 @@
-# Hi, I'm Aero
+# Hi, I'm Dan
 
 I'm a data and AI engineer focused on Python, SQL, and AWS event-driven systems. I build reliable data pipelines and practical internal tools.
 
